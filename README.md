@@ -3,7 +3,7 @@
 
 ### Requirements
 
-* Node >=24 (tested on v24 LTS and v26 current)
+* Node >=26 (tested on v26 LTS)
 * Yarn
 
 ### Aliases (for Ubuntu-like OSes)

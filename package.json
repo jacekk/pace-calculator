@@ -9,15 +9,17 @@
   "author": "JacekK",
   "license": "MIT",
   "engines": {
-    "node": ">=24.0.0"
+    "node": ">=26.0.0"
   },
   "dependencies": {
-    "@onlytabs/jest-coffee-preprocessor": "^2.0.1",
-    "babel-jest": "^30.5.2",
-    "coffeescript": "^2.7.0",
-    "jest": "^30.5.2",
+    "coffeescript": "^2.7.1",
     "moment": "^2.31.0",
     "moment-duration-format": "^2.3.2"
+  },
+  "devDependencies": {
+    "@onlytabs/jest-coffee-preprocessor": "^2.0.1",
+    "babel-jest": "^30.5.2",
+    "jest": "^30.5.2"
   },
   "jest": {
     "transform": {
